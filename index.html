@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catatan</title>
+    <link rel="stylesheet" href="style.css?v=2.0">
+</head>
+<body>
+    <div class="app-layout">
+        <header class="app-header">
+            <h2>Scribble.</h2>
+            <p>Kelola ide cerlangmu hari ini</p>
+        </header>
+
+        <main class="app-main">
+            <form id="noteForm">
+                <input type="hidden" id="noteId">
+                <input type="text" id="judul" placeholder="Tulis judul yang menarik..." required>
+                <textarea id="isi" placeholder="Tuangkan pikiranmu di sini..." rows="4" required></textarea>
+                <div class="form-buttons">
+                    <button type="submit" id="saveBtn">Simpan Catatan</button>
+                    <button type="button" id="cancelBtn" style="display:none;">Batalkan</button>
+                </div>
+            </form>
+
+            <div id="notesList" class="notes-grid"></div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
